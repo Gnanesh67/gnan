@@ -1,4 +1,1 @@
-# gnan
-sample one
-ebfhed
 
